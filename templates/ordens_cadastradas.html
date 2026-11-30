@@ -4,16 +4,37 @@
     <meta charset="UTF-8">
     <title>Ordens Cadastradas</title>
     <style>
-        body { font-family: Arial; padding: 30px; }
-        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
-        th, td { border: 1px solid #999; padding: 8px; text-align: left; }
-        th { background-color: #f2f2f2; }
-        h1 { text-align: center; }
+        body { font-family: Arial; padding: 30px;background-color: #a0a0a0; }
+         img {max-width: 23%;height: auto;margin-bottom: 20px;border-radius: 10px;margin-right: auto;margin-bottom: 8px;display: inline-block;}
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; min-width: 600px }
+        th, td { border: 1px solid #000000; padding: 8px; text-align: left; background-color: #fff7f7}
+        th { background-color: #ccc;
+            text-align: center;
+            }
+        h2 { text-align:center; }
         a { display: block; margin-top: 20px; text-align: center; text-decoration: none; color: #0066cc; }
+
+     @media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    th, td {
+        font-size: 0.9em;
+        padding: 6px;
+    }
+
+    table {
+        min-width: unset;
+    }
+}
     </style>
 </head>
 <body>
-    <h1>Ordens de Serviço Cadastradas</h1>
+    <a href="index.html">
+    <img src="/projeto_giro-main/static/oficina.jpg" alt="Shalom Motos">
+    </a>
+    <h2>Ordens de Serviço Cadastradas</h2>
     <table>
         <tr>
             <th>ID</th>
@@ -32,7 +53,7 @@
         </tr>
         {% endfor %}
     </table>
-    <a href="/">Voltar</a>
+    <a href="/">Voltar para página inicial</a>
 </body>
 </html>
 

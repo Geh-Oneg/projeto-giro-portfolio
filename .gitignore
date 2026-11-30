@@ -1,7 +1,32 @@
+# Python
 __pycache__/
 *.pyc
-.env
-instance/
+*.pyo
+
+# Ambientes virtuais
 venv/
+.venv/
+env/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Bancos de dados
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
 *.sqlite3
 
+# Flask
+instance/
+
+# IDE
+.vscode/
+.idea/
+
+# Anotações locais
+otimizar.rtf

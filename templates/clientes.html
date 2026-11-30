@@ -2,30 +2,53 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+
     <title>Clientes Cadastrados</title>
     <style>
+
         table {
             width: 100%;
             border-collapse: collapse;
             margin-top: 20px;
+            min-width: 600px;
+            
+        }
+        img {
+            max-width: 23%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            margin-right: auto;
+            margin-bottom: 8px;
+            display: inline-block;
+            
         }
 
         th, td {
-            border: 1px solid #333;
+            border: 1px solid #000000;
             padding: 8px;
             text-align: left;
+            background-color: #fff7f7;
+            font-size: 1em;
         }
+        
 
         th {
-            background-color: #f2f2f2;
+            background-color: #ccc;
+            text-align: center;
+          
         }
 
         body {
             font-family: Arial, sans-serif;
             padding: 30px;
+            text-align: center;
+            background-color: #a0a0a0;
+            margin-top: 3px;
+            padding-bottom: 5px;
         }
 
-        h1 {
+        h2 {
             text-align: center;
         }
 
@@ -36,10 +59,29 @@
             text-decoration: none;
             color: #0066cc;
         }
+
+        @media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    th, td {
+        font-size: 0.9em;
+        padding: 6px;
+    }
+
+    table {
+        min-width: unset;
+    }
+}
     </style>
 </head>
 <body>
-    <h1>Clientes Cadastrados</h1>
+
+    <a href="index.html">
+    <img src="/projeto_giro-main/static/oficina.jpg" alt="Shalom Motos">
+    </a>
+    <h2>Clientes Cadastrados</h2>
     <table>
         <tr>
             <th>ID</th>

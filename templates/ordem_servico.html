@@ -7,23 +7,50 @@
         body {
             font-family: Arial, sans-serif;
             text-align: center;
+            background-color: #a0a0a0;
+            margin-top: 3px;
+            padding-bottom: 5px;
+            img {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+       
+            margin-bottom: 8px;
+            display: inline-block;
+            
+        }
+
+        #cabeçalho{
+
+        border: 5px solid #ccc;
+        border-radius: 10px;
+        
+        }
+
         }
         form {
-            max-width: 700px;
+            max-width: 100%;
+            max-width: 60%;
             margin: auto;
+            margin-top: 5px;
             padding: 20px;
-            border: 1px solid #ccc;
+            border: 10px solid #ccc;
             border-radius: 10px;
+            background-color: #fff7f7;
+            margin-bottom: auto;
         }
         input, textarea {
-            width: 100%;
+            width: 90%;
             padding: 10px;
             margin-top: 10px;
             margin-bottom: 15px;
             border: 1px solid #ccc;
             border-radius: 5px;
+            font-size: 1em;
         }
         button {
+            width: 40%;
             background-color: #4CAF50;
             color: white;
             padding: 12px 20px;
@@ -38,12 +65,19 @@
     </style>
 </head>
 <body>
-<h2>Ordem de Serviço</h2>
+
 <form action="/salvar_ordem" method="POST">
-    <h2>Shalom Motos</h2>
+    <a href="index.html">
+    <img src="/projeto_giro-main/static/oficina.jpg" alt="Shalom Motos">
+    </a>
+<div id="cabeçalho">
+<h2>Shalom Motos</h2> 
 <p>CNPJ: 00.000.000/0000-00</p>
 <p>Endereço: Rua Exemplo, 123 - Bairro Centro</p>
 <p>Telefone: (00) 0000-0000</p>
+</div>
+
+<h1>Ordem de Serviço</h1>
 
 <!-- Campos ocultos para enviar os dados ao backend -->
 <input type="hidden" name="nome_oficina" value="Shalom Motos">

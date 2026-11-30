@@ -1,7 +1,10 @@
 from flask import Flask, render_template, request, redirect
 import sqlite3
+from criar_banco import inicializar_banco
 
 app = Flask(__name__)
+
+inicializar_banco()
 
 # Página inicial com ícones
 @app.route('/')
@@ -43,7 +46,6 @@ def salvar_cliente():
 
 
 # Lista de clientes
-import sqlite3
 
 @app.route('/clientes')
 def mostrar_clientes():
@@ -160,9 +162,5 @@ def motos_cadastradas():
     conn.close()
     return render_template("motos_cadastradas.html", motos=motos)
 
-
-
-
-if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0')
-
+if __name__ == "__main__":
+    app.run(host="127.0.0.1", port=5000, debug=False)
